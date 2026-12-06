@@ -1,0 +1,40 @@
+{
+  "name": "naf/cache",
+  "description": "PSR-16 caching with named pools and tag invalidation for NAF.",
+  "type": "naf-plugin",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.3",
+    "naf/framework": "^0.2",
+    "psr/cache": "^3.0",
+    "psr/simple-cache": "^3.0",
+    "symfony/cache": "^7.4"
+  },
+  "suggest": {
+    "ext-redis": "Use Redis via the PhpRedis extension.",
+    "predis/predis": "Use Redis via the optional PHP client if PhpRedis is unavailable."
+  },
+  "autoload": {
+    "psr-4": {
+      "Naf\\Cache\\": "src/"
+    }
+  },
+  "require-dev": {
+    "friendsofphp/php-cs-fixer": "3.95.25",
+    "phpunit/phpunit": "^11.5",
+    "symfony/filesystem": "^7.4"
+  },
+  "scripts": {
+    "test": [
+      "@php vendor/bin/phpunit --colors=always",
+      "@php tests/host.php"
+    ],
+    "style:check": "@php vendor/bin/php-cs-fixer fix --dry-run --diff",
+    "style:fix": "@php vendor/bin/php-cs-fixer fix"
+  },
+  "config": {
+    "platform": {
+      "php": "8.3.0"
+    }
+  }
+}
