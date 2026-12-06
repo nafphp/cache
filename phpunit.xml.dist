@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="vendor/autoload.php" cacheDirectory=".phpunit.cache"
+         failOnWarning="true" failOnRisky="true">
+    <testsuites>
+        <testsuite name="NAF Cache">
+            <directory>tests</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>
